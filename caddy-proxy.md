@@ -32,16 +32,14 @@ yum -y install epel-release
 yum -y install python-pip
 pip install docker-compose
 ```
-- 下载 go 版 [caddy-go.zip](https://github.com/kszym2002/ssrpanel-be/releases/download/caddy-go/caddy-go.zip)
 
-- 解压
-    - `wget https://github.com/kszym2002/ssrpanel-be/releases/download/caddy-go/caddy-go.zip`
-    - `unzip caddy-go.zip -d caddy`
+- 下载 go 版
+    - `git clone https://github.com/skylar031301/caddy-go`
 
 ## docker-compose 使用说明
 - 进入实例目录
      
-`cd /root/caddy`
+`cd /root/caddy-go`
 
 - 部署全部容器
      
@@ -57,7 +55,7 @@ pip install docker-compose
 
 - 查询部分容器log
      
-`docker-compose logs v2ray/ssrmu`
+`docker-compose logs ssrmu/v2ray`
 
 - 重启全部容器
      
