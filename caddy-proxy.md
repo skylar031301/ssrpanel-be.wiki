@@ -23,8 +23,8 @@
 - ubuntu、debian、centos7 的系统 执行 `curl -fsSL get.docker.com | sh`
 - centos6 的系统 使用 [vinga](https://github.com/kszym2002/ssrpanel-be/wiki/Centos%E5%AE%89%E8%A3%85docker-ce%E6%95%99%E7%A8%8B) 大佬的方法进行安装
 - 安装docker-compose 执行
-    - `curl -L "https://github.com/docker/compose/releases/download/1.23.1/docker-compose-$(uname -s)-$(uname -m)" -o /usr/local/bin/docker-compose`
-    - `chmod +x /usr/local/bin/docker-compose`
+    - `curl -L "https://github.com/docker/compose/releases/download/1.23.1/docker-compose-$(uname -s)-$(uname -m)" -o /usr/bin/docker-compose`
+    - `chmod +x /usr/bin/docker-compose`
 - centos 安装docker-compose 执行
 
 ```
